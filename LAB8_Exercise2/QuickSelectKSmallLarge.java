@@ -1,8 +1,10 @@
 /*
- * Name: [Name]
- * Student ID: [Student ID]
- * Date: [Date]
+
+ * Name: SAFİYE ZEYNEP DEMİRYÜLEK    
+ * Student ID: 240440010
+ * Date: 12/12/2026
  */
+
 
 import java.util.Scanner;
 

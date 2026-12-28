@@ -2,9 +2,10 @@
 
 ## Student Information
 
-- Name: [Name]
-- Student ID: [Student ID]
-- Date: [Date]
+- **Name:** SAFİYE ZEYNEP DEMİRYÜLEK
+- **Student ID:** 240440010
+- **Date:** 12/12/2026
+
 
 ## Project Structure
 
@@ -93,7 +94,7 @@ git commit -m "feat: implement merge sort chocolate distribution and quickselect
 git add README.md COMPLEXITY_NOTES.md
 git commit -m "docs: add lab 8 instructions and complexity analysis"
 
-git remote add origin https://github.com/<your-username>/<your-repository>.git
+git remote add origin https://github.com/zeynepdemiryyy/ceng201_lab8.git
 git push -u origin lab8-sorting-algorithms
 ```
 
